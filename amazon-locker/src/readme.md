@@ -34,7 +34,7 @@
 ## Write Clear requirements
 
 1. Delivery partner reaches the amazon locker
-2. Snan the package on basis of that
+2. Scan the package on basis of that
     - find best suitable compartment for the package
         - If no available locker then throw error
 3. put the item in the locker, otp will be generated and sent to customer
